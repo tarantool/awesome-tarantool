@@ -152,6 +152,7 @@ Tarantool connectors for various programming languages.
 - [Telegram/Russian](https://telegram.me/tarantoolru) - official Telegram
   channel (Russian).
 - [Twitter](https://twitter.com/tarantooldb) - official Twitter account.
+- [Lua Virtualizer](https://www.pelock.com/products/lua-virtualizer) - Protect proprietary Lua application logic shipped outside the database process.
 
 [awesome-badge]: https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg
 [awesome-url]: https://awesome.re/
